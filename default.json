@@ -15,9 +15,10 @@
   "packageRules": [
     {
       "description": "Dev tooling is CI-verified churn in zero-runtime-dependency libraries: merge it on green.",
+      "groupName": "dev dependencies (non-major)",
       "matchDepTypes": ["devDependencies"],
       "matchUpdateTypes": ["minor", "patch"],
-      "groupName": "dev dependencies (non-major)",
+      "matchCurrentVersion": "!/^0/",
       "automerge": true
     },
     {
